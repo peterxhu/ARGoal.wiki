@@ -1,4 +1,4 @@
-# ARGoal: How-To Guide 
+# ARGoal: How-To Guide For "Virtual Goal"
 
 Things you can do
 * Place virtual objects: 
