@@ -1,35 +1,24 @@
 # ARGoal: How-To Guide For "Goal Distance"
 
 Things you can do
-* Place virtual objects: 
+* Goal Distance: 
 First you will need to wait for the experience to initialize. 
-Say you have a coffee table and the ground. You should be able to reliably add 
-To help you out, there are two settings.
-Note that the darker it is, the harder it is to find a surface and thus the harder it is to accurately place an object.
+Say you have a grassy field as the ground. You should be able to reliably add a reference marker the ground surface as long as it's well lit (the darker it is, the harder it is to find a surface and thus the harder it is to accurately place an object). You can place markers in the air too but the accuracy with respect to the cross
 
-* Launch virtual objects:
-Once you have selected a virtual soccer net or field goal, you will notice that a new button has appeared second to the left in the bottom row of buttons. Insert image here.
-Your horizontal aim is controlled by moving your camera left or right. Wherever your phone is facing is 
-You can single press
-You can long press
-Be careful, if you hold too long the ball won't be going anywhere. Once the meter hits 1.0, your ball is stuck. You can shoot another ball at it to move it away or you can restart the experience if you've really messed it up. 
+1) See the cross hair (+) in the center? Point it at your first reference point (i.e. the goal line on the ground), which will use a sphere to mark the location on the surface. The press the mark goal button to drop a marker at the crosshair.
+2) Once the first marker is placed, watch the real-time distance panel to track how far you are from goal. The distance is relative to where the cross hair is pointing.
+3) When you are far enough, press the mark me button which will drop a second point and measure the distance between. A line between will be drawn. 
+4) Suggestion: use the marker to help you place the ball as a spot. Then take your shot!
+5) Tapping the screen will also drop markers. Nothing is stopping from using this to measure objects on a smaller scales/distances as well.
 
-* Get confetti:
-Make sure you have this setting enabled. Insert image here.
+* Restart Button: 
+This app is using ARKit, a brand new framework from Apple. There will be times when the surfaces aren't detected properly, times where the camera freezes, and times of other general inconveniences. Use the restart button in the top right corner to restart the experience and reinitialize the AR utilities. 
+If issues persist after restarting, use the (X) close experience button to go out to the landing screen and come back into "Goal Distance".
 
 * Screenshot your experience: 
 Using the left most button in the bottom row of buttons, you can capture your memories from ARGoal.
 
-Have you tried
-* Long pressing the trigger button?
-* Pinching and zooming with the virtual objects?
-
 Understanding Settings and Configurations
-* Detailed Messages: Enabling detailed messages allows you to view the status of the AR world tracking state. In other words, 
-
-Understanding Augmented Reality
-Recommended reading:
-Recommended video:
-
-Limitations:
+-* Detailed Messages: Enabling detailed messages allows you to view the status of the AR world tracking state in a dedicated message panel at the top. 
+(How-To-Guide still under construction)
 
