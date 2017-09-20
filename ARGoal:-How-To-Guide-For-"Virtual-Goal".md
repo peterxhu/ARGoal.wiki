@@ -21,8 +21,12 @@ Say you have a coffee table and the ground. You should be able to reliably add a
 
 * Restart Button: 
 This app is using ARKit, a brand new framework from Apple. There will be times when the virtual goal will stutter after being placed, times when surfaces aren't detected properly, times where the camera freezes, and times of other general inconveniences. Use the restart button in the top right corner to restart the experience and reinitialize the AR utilities. 
-If issues persist after restarting, use the (X) close experience button to go out to the landing screen and come back into whichever mode you were in.
+If issues persist after restarting, use the (X) close experience button to go out to the landing screen and come back into "Virtual Goals".
 
 * Screenshot your experience: 
 Using the left most button in the bottom row of buttons, you can capture your memories from ARGoal.
+
+Understanding Settings and Configurations
+-* Detailed Messages: Enabling detailed messages allows you to view the status of the AR world tracking state in a dedicated message panel at the top. 
+(How-To-Guide still under construction)
 
